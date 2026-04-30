@@ -1,1 +1,1 @@
-print ("App, feature: Login")
+print ("App, feature: Login, register")
